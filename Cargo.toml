@@ -1,0 +1,10 @@
+[package]
+name = "ds_recorder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libnds_sys = { git = "https://github.com/SeleDreams/libnds-sys.git", rev = "14c92ea52ecc0b717ecca751a5aeaff72564dcfa" }
+
+[package.metadata.nds]
+romfs_dir = "romfs"

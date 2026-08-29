@@ -1,0 +1,7 @@
+/target
+
+# Editor/local config with machine-specific paths
+/.vscode
+
+# Claude Code local settings
+/.claude/settings.local.json
