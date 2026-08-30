@@ -10,8 +10,5 @@ BlocksDS/Wonderful and `cargo-nds`.
 
 ## Demo
 
-<!-- TODO: add a video of the preview running on hardware/emulator -->
+<video src="docs/demo.mp4" controls width="400"></video>
 
-## Usage
-
-Press A to switch cameras.
