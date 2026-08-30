@@ -11,6 +11,3 @@ BlocksDS/Wonderful and `cargo-nds`.
 ## Demo
 
 <img src="docs/demo.gif" width="400">
-
-Full quality: [demo.mp4](docs/demo.mp4)
-
