@@ -1,0 +1,3 @@
+[cargo]
+target = "armv5te-nintendo-ds.json"
+extraArgs = ["-Z", "build-std=core,alloc"]
